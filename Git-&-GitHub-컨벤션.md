@@ -1,7 +1,3 @@
-# Git & GitHub 컨벤션
-
-AntBot의 커밋 컨벤션입니다.
-
 ## 브랜치 전략
 
 main(master) - develop - feature 브랜치 전략을 사용합니다.
