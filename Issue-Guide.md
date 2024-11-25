@@ -1,4 +1,5 @@
 ## 이슈 템플릿
+
 ```markdown
 ## 개요
 - 작업 주제를 적어주세요
@@ -12,25 +13,26 @@
 ```
 
 ## 이슈 제목 형식
-```
+
+```markdown
 [타입] 이슈 제목
 ```
 
-### 이슈 타입
-- `[Feature]`: 기능 개발
-- `[Bug]`: 버그 수정
-- `[Docs]`: 문서 작업
-- `[Enhance]`: 개선 작업
+## 라벨 종류
 
-## 라벨 관리
-```
-우선순위 라벨:
-- priority/high: 높은 우선순위
-- priority/medium: 중간 우선순위
-- priority/low: 낮은 우선순위
+| 라벨 | 설명 |
+|------|------|
+| `feat` | 새로운 기능 개발 |
+| `fix` | 버그 수정 |
+| `docs` | 문서 작업 |
+| `refactor` | 코드 리팩토링 |
+| `test` | 테스트 코드 |
+| `style` | 코드 포맷팅, 세미콜론 등 스타일 수정 |
+| `chore` | 빌드 업무 수정, 패키지 매니저 수정 등 |
 
-상태 라벨:
-- status/review-needed: 리뷰 필요
-- status/in-progress: 진행중
-- status/blocked: 막힘 상태
+## 라벨 사용 예시
+
+```markdown
+이슈: [Feat] 회원가입 기능 구현
+라벨: feat
 ```
